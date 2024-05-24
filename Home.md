@@ -53,13 +53,13 @@ header에 "user-email: example@sipe.com" 처럼 전달해주세요. ( 매번 전
 ```json
 {
   "id" : 1,
-  "title": "싱가폴 여행플랜을 다음과 같이 짜보았어요",
+  "title": "싱가폴 여행 계획을\n아래와 같이 짜보았어요",
   "thumbnail": "이미지 주소"
   "userInput": {
     "location": "싱가폴",
     "duration": 3,
     "people": 2,
-    "groupType": "연인",, 
+    "groupType": "연인",
     "budget": 250,
     "keywords": [
       "맛집",
@@ -78,7 +78,8 @@ header에 "user-email: example@sipe.com" 처럼 전달해주세요. ( 매번 전
     ]
   },
   "budget": {
-    "accommodation": "중저가 호텔추천(1박 10~20만원)", 
+    "accommodationMain": "중저가 호텔추천",
+    "accommodationSub": "1박 10~20만원",
     "transportation": "50만원~100만원" 
   },
   "travelPlan": [
@@ -143,7 +144,8 @@ header에 "user-email: example@sipe.com" 처럼 전달해주세요. ( 매번 전
 | userInput.groupType                                    | String | false                             | 누구랑 가는지 ( 혼자 / 가족 / 친구 / 연인 )                  |
 | userInput.budget                                       | Number | false                             | 예산                                                         |
 | userInput.keywords[]                                   | Array  |                                   | 키워드 (맛집,쇼핑,핫플,인스타그램 사진,아이와 함께,반려동물과 함께,전시,액티비티,가성비,데이트,기념일,로컬들이 많이 가는,호화여행 ) |
-| budget.accommodation                                   | String | false                             | 숙박 예산                                                    |
+| budget.accommodationMain                                   | String | false                             | 숙박 추천                                                    |
+| budget.accommodationSub                                   | String | false                             | 숙박 예산                                                    |
 | budget.transportation                                  | Sting  | false                             | 교통 예산                                                    |
 | travelPlan[]                                           | Array  |                                   | 여행 계획                                                    |
 | travelPlan[].day                                       | Number | true                              | 며칠                                                         |
@@ -263,13 +265,13 @@ header에 "user-email: example@sipe.com" 처럼 전달해주세요. ( 매번 전
 ```json
 {
   "id" : 1,
-  "title": "싱가폴 여행플랜을 다음과 같이 짜보았어요",
+  "title": "싱가폴 여행 계획을\n아래와 같이 짜보았어요",
   "thumbnail": "썸네일 주소",
   "userInput": {
     "location": "싱가폴",
     "duration": 3,
     "people": 2,
-    "groupType": "연인",, 
+    "groupType": "연인",
     "budget": 250,
     "keywords": [
       "맛집",
@@ -288,7 +290,8 @@ header에 "user-email: example@sipe.com" 처럼 전달해주세요. ( 매번 전
     ]
   },
   "budget": {
-    "accommodation": "중저가 호텔추천(1박 10~20만원)", 
+    "accommodationMain": "중저가 호텔추천",
+    "accommodationSub": "1박 10~20만원",
     "transportation": "50만원~100만원" 
   },
   "travelPlan": [
@@ -351,7 +354,8 @@ header에 "user-email: example@sipe.com" 처럼 전달해주세요. ( 매번 전
 | userInput.groupType                                    | String | false                             | 누구랑 가는지 ( 혼자 / 가족 / 친구 / 연인 )                  |
 | userInput.budget                                       | Number | false                             | 예산                                                         |
 | userInput.keywords[]                                   | Array  |                                   | 키워드 (맛집,쇼핑,핫플,인스타그램 사진,아이와 함께,반려동물과 함께,전시,액티비티,가성비,데이트,기념일,로컬들이 많이 가는,호화여행 ) |
-| budget.accommodation                                   | String | false                             | 숙박 예산                                                    |
+| budget.accommodationMain                                   | String | false                             | 숙박 추천                                                    |
+| budget.accommodationSub                                   | String | false                             | 숙박 예산                                                    |
 | budget.transportation                                  | Sting  | false                             | 교통 예산                                                    |
 | travelPlan[]                                           | Array  |                                   | 여행 계획                                                    |
 | travelPlan[].day                                       | Number | true                              | 며칠                                                         |
