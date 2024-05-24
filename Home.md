@@ -1,6 +1,4 @@
-# 북마크나 히스토리 기능을 활용하려면
-
-header에 "user-email: example@sipe.com" 처럼 전달해주세요. ( 매번 전달해주셔도 됨 )
+# header에 "user-email: example@sipe.com" 처럼 전달해주세요.
 
 # POST /travel-plan
 
@@ -126,7 +124,8 @@ header에 "user-email: example@sipe.com" 처럼 전달해주세요. ( 매번 전
           },
         ]
       }
-    ]
+    ],
+  "isBookmarked": true
 }
 ```
 
@@ -156,7 +155,7 @@ header에 "user-email: example@sipe.com" 처럼 전달해주세요. ( 매번 전
 | travelPlan[].schedule[].title.activities[].category    | String | false                             | 스케줄 내 활동 카테고리                                      |
 | travelPlan[].schedule[].title.activities[].type        | String | true                              | 스케줄 내 활동 타입 ( COMPLEX => 이미지 포함, TEXT => 이미지 x ) |
 | travelPlan[].schedule[].title.activities[].type.imgUrl | Sting  | false ( COMPLEX 타입인경우 true ) | 스케줄 내 활동 이미지 주소                                   |
-
+| isBookmarked | Boolean  | true | 북마크 저장 여부                                 |
 
 
 # GET /search-history?onlyBookmarked=false
@@ -338,7 +337,8 @@ header에 "user-email: example@sipe.com" 처럼 전달해주세요. ( 매번 전
           },
         ]
       }
-    ]
+    ],
+  "isBookmarked": true
 }
 ```
 
@@ -366,3 +366,4 @@ header에 "user-email: example@sipe.com" 처럼 전달해주세요. ( 매번 전
 | travelPlan[].schedule[].title.activities[].category    | String | false                             | 스케줄 내 활동 카테고리                                      |
 | travelPlan[].schedule[].title.activities[].type        | String | true                              | 스케줄 내 활동 타입 ( COMPLEX => 이미지 포함, TEXT => 이미지 x ) |
 | travelPlan[].schedule[].title.activities[].type.imgUrl | Sting  | false ( COMPLEX 타입인경우 true ) | 스케줄 내 활동 이미지 주소                                   |
+| isBookmarked | Boolean  | true | 북마크 저장 여부                                 |
