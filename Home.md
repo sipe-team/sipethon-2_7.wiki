@@ -194,8 +194,8 @@ header에 "user-email: example@sipe.com" 처럼 전달해주세요. ( 매번 전
              "로컬들이 많이 가는",
              "호화여행"
           ],
-        	"createdAt": "4월 17일 오후 8시",
-        	"isBookmarked" : true
+          "createdAt": "4월 17일 오후 8시",
+          "isBookmarked" : true
       }
    ]
 }
