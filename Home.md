@@ -350,7 +350,7 @@ header에 "user-email: example@sipe.com" 처럼 전달해주세요. ( 매번 전
 | travelPlan[]                                           | Array  |                                   | 여행 계획                                                    |
 | travelPlan[].day                                       | Number | true                              | 며칠                                                         |
 | travelPlan[].schedule[]                                | Array  |                                   | 여행 계획 스케줄                                             |
-| travelPlan[].schedule[].title                          | String | true                              | 예행 계획 타이틀                                             |
+| travelPlan[].schedule[].title                          | String | true                              | 스케줄 타이틀                                             |
 | travelPlan[].schedule[].title.activities[]             | Array  |                                   | 스케줄 내 활동                                               |
 | travelPlan[].schedule[].title.activities[].title       | String | true                              | 스케줄 내 활동 이름                                          |
 | travelPlan[].schedule[].title.activities[].category    | String | false                             | 스케줄 내 활동 카테고리                                      |
