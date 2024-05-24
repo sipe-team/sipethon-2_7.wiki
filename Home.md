@@ -154,7 +154,7 @@
 | travelPlan[].schedule[].title.activities[].title       | String | true                              | 스케줄 내 활동 이름                                          |
 | travelPlan[].schedule[].title.activities[].category    | String | false                             | 스케줄 내 활동 카테고리                                      |
 | travelPlan[].schedule[].title.activities[].type        | String | true                              | 스케줄 내 활동 타입 ( COMPLEX => 이미지 포함, TEXT => 이미지 x ) |
-| travelPlan[].schedule[].title.activities[].type.imgUrl | Sting  | false ( COMPLEX 타입인경우 true ) | 스케줄 내 활동 이미지 주소                                   |
+| travelPlan[].schedule[].title.activities[].type.imgUrl | String  | false ( COMPLEX 타입인경우 true ) | 스케줄 내 활동 이미지 주소                                   |
 | isBookmarked | Boolean  | true | 북마크 저장 여부                                 |
 
 
@@ -365,5 +365,5 @@
 | travelPlan[].schedule[].title.activities[].title       | String | true                              | 스케줄 내 활동 이름                                          |
 | travelPlan[].schedule[].title.activities[].category    | String | false                             | 스케줄 내 활동 카테고리                                      |
 | travelPlan[].schedule[].title.activities[].type        | String | true                              | 스케줄 내 활동 타입 ( COMPLEX => 이미지 포함, TEXT => 이미지 x ) |
-| travelPlan[].schedule[].title.activities[].type.imgUrl | Sting  | false ( COMPLEX 타입인경우 true ) | 스케줄 내 활동 이미지 주소                                   |
+| travelPlan[].schedule[].title.activities[].type.imgUrl | String  | false ( COMPLEX 타입인경우 true ) | 스케줄 내 활동 이미지 주소                                   |
 | isBookmarked | Boolean  | true | 북마크 저장 여부                                 |
