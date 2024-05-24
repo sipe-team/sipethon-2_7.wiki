@@ -55,10 +55,10 @@
   "thumbnail": "이미지 주소"
   "userInput": {
     "location": "싱가폴",
-    "duration": 3,
-    "people": 2,
+    "duration": "3박 4일",
+    "people": "2명",
     "groupType": "연인",
-    "budget": 250,
+    "budget": "250만원",
     "keywords": [
       "맛집",
       "쇼핑",
@@ -138,10 +138,10 @@
 | thumbnail                                                  | String | true                              | 썸네일 이미지 주소                                                         |
 | userInput                                              | Object | true                              | 유저 입력                                                    |
 | userInput.location                                     | String | true                              | 여행지                                                       |
-| userInput.duration                                     | Number | true                              | 몇 박                                                        |
-| userInput.people                                       | Number | true                              | 인원                                                         |
+| userInput.duration                                     | String | true                              | 몇 박                                                        |
+| userInput.people                                       | String | true                              | 인원                                                         |
 | userInput.groupType                                    | String | false                             | 누구랑 가는지 ( 혼자 / 가족 / 친구 / 연인 )                  |
-| userInput.budget                                       | Number | false                             | 예산                                                         |
+| userInput.budget                                       | String | false                             | 예산                                                         |
 | userInput.keywords[]                                   | Array  |                                   | 키워드 (맛집,쇼핑,핫플,인스타그램 사진,아이와 함께,반려동물과 함께,전시,액티비티,가성비,데이트,기념일,로컬들이 많이 가는,호화여행 ) |
 | budget.accommodationMain                                   | String | false                             | 숙박 추천                                                    |
 | budget.accommodationSub                                   | String | false                             | 숙박 예산                                                    |
@@ -179,10 +179,10 @@
           "id": 1,
           "thumbnail": "이미지 주소",
           "location":"싱가폴",
-          "duration":3,
-          "people":2,
+          "duration":"3박 4일",
+          "people":"2명",
           "groupType":"연인", 
-          "budget": 250, 
+          "budget": "250만원", 
           "keywords":[ 
              "맛집",
              "쇼핑",
@@ -213,10 +213,10 @@
 | searchHistory[].id           | Number  | true     | 검색 기록 id                                                 |
 | searchHistory[].thumbnail                                                  | String | true                              | 썸네일 이미지 주소                                                         |
 | searchHistory[].location     | String  | true     | 여행지                                                       |
-| searchHistory[].duration     | Number  | true     | 몇 박                                                        |
-| searchHistory[].people       | Number  | true     | 인원                                                         |
+| searchHistory[].duration     | String  | true     | 몇 박                                                        |
+| searchHistory[].people       | String  | true     | 인원                                                         |
 | searchHistory[].groupType    | String  | false    | 누구랑 가는지 ( 혼자 / 가족 / 친구 / 연인 )                  |
-| searchHistory[].budget       | Number  | false    | 예산                                                         |
+| searchHistory[].budget       | String  | false    | 예산                                                         |
 | searchHistory[].keywords[]   | Array   |          | 키워드 (맛집,쇼핑,핫플,인스타그램 사진,아이와 함께,반려동물과 함께,전시,액티비티,가성비,데이트,기념일,로컬들이 많이 가는,호화여행 ) |
 | searchHistory[].createdAt    | String  | true     | 검색 기록 시간                                               |
 | searchHistory[].isBookmarked | Boolean | true     | 검색 기록 북마크 여부                                        |
@@ -268,10 +268,10 @@
   "thumbnail": "썸네일 주소",
   "userInput": {
     "location": "싱가폴",
-    "duration": 3,
-    "people": 2,
+    "duration": "3박 4일",
+    "people": "2명",
     "groupType": "연인",
-    "budget": 250,
+    "budget": "250명",
     "keywords": [
       "맛집",
       "쇼핑",
@@ -349,10 +349,10 @@
 | thumbnail                                                  | String | true                              | 썸네일 주소                                                         |
 | userInput                                              | Object | true                              | 유저 입력                                                    |
 | userInput.location                                     | String | true                              | 여행지                                                       |
-| userInput.duration                                     | Number | true                              | 몇 박                                                        |
-| userInput.people                                       | Number | true                              | 인원                                                         |
+| userInput.duration                                     | String | true                              | 몇 박                                                        |
+| userInput.people                                       | String | true                              | 인원                                                         |
 | userInput.groupType                                    | String | false                             | 누구랑 가는지 ( 혼자 / 가족 / 친구 / 연인 )                  |
-| userInput.budget                                       | Number | false                             | 예산                                                         |
+| userInput.budget                                       | String | false                             | 예산                                                         |
 | userInput.keywords[]                                   | Array  |                                   | 키워드 (맛집,쇼핑,핫플,인스타그램 사진,아이와 함께,반려동물과 함께,전시,액티비티,가성비,데이트,기념일,로컬들이 많이 가는,호화여행 ) |
 | budget.accommodationMain                                   | String | false                             | 숙박 추천                                                    |
 | budget.accommodationSub                                   | String | false                             | 숙박 예산                                                    |
