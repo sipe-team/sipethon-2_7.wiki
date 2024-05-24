@@ -54,6 +54,7 @@ header에 "user-email: example@sipe.com" 처럼 전달해주세요. ( 매번 전
 {
   "id" : 1,
   "title": "싱가폴 여행플랜을 다음과 같이 짜보았어요",
+  "thumbnail": "이미지 주소"
   "userInput": {
     "location": "싱가폴",
     "duration": 3,
@@ -134,6 +135,7 @@ header에 "user-email: example@sipe.com" 처럼 전달해주세요. ( 매번 전
 | ------------------------------------------------------ | ------ | --------------------------------- | ------------------------------------------------------------ |
 | id                                                     | Number | true                              | 아이디                                                       |
 | title                                                  | String | true                              | 제목                                                         |
+| thumbnail                                                  | String | true                              | 썸네일 이미지 주소                                                         |
 | userInput                                              | Object | true                              | 유저 입력                                                    |
 | userInput.location                                     | String | true                              | 여행지                                                       |
 | userInput.duration                                     | Number | true                              | 몇 박                                                        |
@@ -174,6 +176,7 @@ header에 "user-email: example@sipe.com" 처럼 전달해주세요. ( 매번 전
    "searchHistory":[
       {
           "id": 1,
+          "thumbnail": "이미지 주소",
           "location":"싱가폴",
           "duration":3,
           "people":2,
@@ -207,6 +210,7 @@ header에 "user-email: example@sipe.com" 처럼 전달해주세요. ( 매번 전
 | ---------------------------- | ------- | -------- | ------------------------------------------------------------ |
 | searchHistory[]              | Array   |          | 검색 기록                                                    |
 | searchHistory[].id           | Number  | true     | 검색 기록 id                                                 |
+| searchHistory[].thumbnail                                                  | String | true                              | 썸네일 이미지 주소                                                         |
 | searchHistory[].location     | String  | true     | 여행지                                                       |
 | searchHistory[].duration     | Number  | true     | 몇 박                                                        |
 | searchHistory[].people       | Number  | true     | 인원                                                         |
@@ -260,6 +264,7 @@ header에 "user-email: example@sipe.com" 처럼 전달해주세요. ( 매번 전
 {
   "id" : 1,
   "title": "싱가폴 여행플랜을 다음과 같이 짜보았어요",
+  "thumbnail": "썸네일 주소",
   "userInput": {
     "location": "싱가폴",
     "duration": 3,
@@ -338,6 +343,7 @@ header에 "user-email: example@sipe.com" 처럼 전달해주세요. ( 매번 전
 | ------------------------------------------------------ | ------ | --------------------------------- | ------------------------------------------------------------ |
 | id                                                     | Number | true                              | 아이디                                                       |
 | title                                                  | String | true                              | 제목                                                         |
+| thumbnail                                                  | String | true                              | 썸네일 주소                                                         |
 | userInput                                              | Object | true                              | 유저 입력                                                    |
 | userInput.location                                     | String | true                              | 여행지                                                       |
 | userInput.duration                                     | Number | true                              | 몇 박                                                        |
